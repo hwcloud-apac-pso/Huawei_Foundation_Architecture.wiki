@@ -1,4 +1,4 @@
-FAQ - Huawei Foundation Architecture  (HFA) on Terraform
+# **FAQ - Huawei Foundation Architecture  (HFA) on Terraform**
 
 *Q1: What is Huawei Foundation Architecture (HFA)?*
 An HFA is a framework that defines the recommendation of a well-architected and multi-account Huawei Cloud environment. You should consider using HFA as a starting point from which you can deploy workloads and applications. It provides a minimum baseline to get started with multi-account architecture, identity and access management, governance, data security, network design, and logging.
